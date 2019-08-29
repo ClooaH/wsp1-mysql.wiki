@@ -1,3 +1,4 @@
-php filer initieras med "<?php" och avslutas med "?>"
+php7.2.conf kontrollerar apache2 infon
 
-# <?php info.php ?>
+ändra den för att se den infon
+
