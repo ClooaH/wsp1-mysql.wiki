@@ -1,3 +1,3 @@
 php filer initieras med "<?php" och avslutas med "?>"
 
-<?php info.php ?>
+# <?php info.php ?>
